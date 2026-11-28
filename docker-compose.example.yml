@@ -1,0 +1,24 @@
+services:
+  qbittorrent:
+    image: dgcosenza/qbittorrent:latest
+    container_name: qbittorrent
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:8080:8080"
+      - "6881:6881/tcp"
+      - "6881:6881/udp"
+    environment:
+      TZ: "Etc/UTC"
+      WEBUI_PORT: "8080"
+      TORRENTING_PORT: "6881"
+    volumes:
+      - qbittorrent_config:/config
+      - qbittorrent_downloads:/downloads
+
+volumes:
+  qbittorrent_config:
+  qbittorrent_downloads:
