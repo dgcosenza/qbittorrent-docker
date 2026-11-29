@@ -7,7 +7,12 @@ fi
 
 PROFILE_DIR="/config"
 if [ ! -w "${PROFILE_DIR}" ]; then
-  echo "WARN: ${PROFILE_DIR} is not writable by uid $(id -u):$(id -g) (host bind-mount likely owned by root; run 'chown -R 1000:1000 ./config ./downloads' on host). Falling back to /tmp/qbt-config." >&2
+  if awk -v d="${PROFILE_DIR}" '$2 == d {f=1} END {exit !f}' /proc/mounts 2>/dev/null && [ "${ALLOW_EPHEMERAL_FALLBACK:-false}" != "true" ]; then
+    echo "ERROR: Mounted volume ${PROFILE_DIR} is not writable by UID $(id -u):GID $(id -g)." >&2
+    echo "Fix: run 'chown -R $(id -u):$(id -g) <host_config_dir>' or use Docker named volumes (or set ALLOW_EPHEMERAL_FALLBACK=true)." >&2
+    exit 1
+  fi
+  echo "WARN: ${PROFILE_DIR} is not writable by uid $(id -u):$(id -g); using ephemeral /tmp/qbt-config." >&2
   PROFILE_DIR="/tmp/qbt-config"
 fi
 
