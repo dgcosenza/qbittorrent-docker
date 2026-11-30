@@ -5,6 +5,17 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 
 <!-- changelog:auto -->
 
+## [5.1.0] — 2026-11-30
+
+### Automated Daily Build
+- Verified components: qBittorrent-nox `5.1.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
+- CVEs resolved since previous scan: `CVE-2026-86139`.
+- Published multi-arch digest (Docker Hub + GHCR): `dgcosenza/qbittorrent@sha256:2a8204bd42f550a47cfa6d9a57c6301a45ee32ce18150a1421e04dc1e6f1edb3` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [5.1.0] — 2026-11-29
 
 ### Automated Daily Build

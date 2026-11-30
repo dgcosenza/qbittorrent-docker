@@ -48,11 +48,11 @@ A hardened, rootless multi-arch **qBittorrent (`qbittorrent-nox`)** headless Bit
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 73.2 MB, arm64: 205.5 MB` |
-| Last verified build (UTC) | `2026-11-29` |
-| Published multi-arch digest | `dgcosenza/qbittorrent@sha256:673969c70b45f6198e6cc7e595e570cb46161fc4302d0c735f2391ff21b87f93` |
-| GHCR mirror | `ghcr.io/dgcosenza/qbittorrent@sha256:673969c70b45f6198e6cc7e595e570cb46161fc4302d0c735f2391ff21b87f93` |
+| Last verified build (UTC) | `2026-11-30` |
+| Published multi-arch digest | `dgcosenza/qbittorrent@sha256:2a8204bd42f550a47cfa6d9a57c6301a45ee32ce18150a1421e04dc1e6f1edb3` |
+| GHCR mirror | `ghcr.io/dgcosenza/qbittorrent@sha256:2a8204bd42f550a47cfa6d9a57c6301a45ee32ce18150a1421e04dc1e6f1edb3` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (25 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (24 upstream-unfixed) |
 <!-- versions:end -->
 
 ## Supported Tags
