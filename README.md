@@ -33,7 +33,7 @@ A hardened, rootless multi-arch **qBittorrent (`qbittorrent-nox`)** headless Bit
 
 - **Docker Hub:** [`dgcosenza/qbittorrent`](https://hub.docker.com/r/dgcosenza/qbittorrent)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/qbittorrent`](https://github.com/dgcosenza/qbittorrent-docker/pkgs/container/qbittorrent) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/qbittorrent`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/qbittorrent`](https://gitlab.com/dgcosenza/containers/container_registry/13089931) (identical signed digest)
 - **Source Repository:** [`dgcosenza/qbittorrent-docker`](https://github.com/dgcosenza/qbittorrent-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A hardened, rootless multi-arch **qBittorrent (`qbittorrent-nox`)** headless Bit
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/qbittorrent`), **GHCR** (`ghcr.io/dgcosenza/qbittorrent`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/qbittorrent`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -150,6 +152,8 @@ cosign verify \
   --certificate-identity-regexp="^https://github\.com/dgcosenza/qbittorrent-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/qbittorrent:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/qbittorrent:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/qbittorrent:latest)
 
 gh attestation verify oci://ghcr.io/dgcosenza/qbittorrent:latest --owner dgcosenza
 ```
