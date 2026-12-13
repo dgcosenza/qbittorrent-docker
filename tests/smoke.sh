@@ -13,7 +13,7 @@ trap cleanup EXIT
 
 VER="$(docker run --rm "$IMAGE" qbittorrent-nox --version)"
 echo "qBittorrent version: ${VER}"
-printf '%s' "$VER" | grep -qE 'qBittorrent v[0-9]+\.'
+grep -qE 'qBittorrent v[0-9]+\.' <<< "$VER"
 
 docker volume create "$VOL_CFG" >/dev/null
 docker volume create "$VOL_DL" >/dev/null
