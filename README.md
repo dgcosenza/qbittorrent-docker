@@ -49,10 +49,10 @@ A hardened, rootless multi-arch **qBittorrent (`qbittorrent-nox`)** headless Bit
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 72.7 MB, arm64: 200.6 MB` |
-| Last verified build (UTC) | `2026-12-12` |
-| Published multi-arch digest | `dgcosenza/qbittorrent@sha256:a52eeb6eee3c73df59b04c93c12940ce758c47903ea5f02ddeae417d217a43bf` |
-| GHCR mirror | `ghcr.io/dgcosenza/qbittorrent@sha256:a52eeb6eee3c73df59b04c93c12940ce758c47903ea5f02ddeae417d217a43bf` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/qbittorrent@sha256:a52eeb6eee3c73df59b04c93c12940ce758c47903ea5f02ddeae417d217a43bf` |
+| Last verified build (UTC) | `2026-12-13` |
+| Published multi-arch digest | `dgcosenza/qbittorrent@sha256:14a16e06b89dee3ff56315c7ebeb35ae16dcb75c497f18ddd890c10f5a42e0a8` |
+| GHCR mirror | `ghcr.io/dgcosenza/qbittorrent@sha256:14a16e06b89dee3ff56315c7ebeb35ae16dcb75c497f18ddd890c10f5a42e0a8` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/qbittorrent@sha256:14a16e06b89dee3ff56315c7ebeb35ae16dcb75c497f18ddd890c10f5a42e0a8` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
 <!-- versions:end -->
