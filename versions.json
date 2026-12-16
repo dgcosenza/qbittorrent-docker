@@ -24,9 +24,9 @@
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
   "build_date": "2026-12-16",
-  "built_at_utc": "2026-12-16T01:29:36Z",
-  "image_digest": "dgcosenza/qbittorrent@sha256:2e649611b609813b18668b3d6bc6d159ee9eb4c6e5c1e24afd6cb236a4ac2e27",
-  "ghcr_digest": "ghcr.io/dgcosenza/qbittorrent@sha256:2e649611b609813b18668b3d6bc6d159ee9eb4c6e5c1e24afd6cb236a4ac2e27",
+  "built_at_utc": "2026-12-16T16:16:45Z",
+  "image_digest": "dgcosenza/qbittorrent@sha256:99255c1cb8cfa5a17492c9f17027a70af71b4a44caccf24e4600cb09b5ed2851",
+  "ghcr_digest": "ghcr.io/dgcosenza/qbittorrent@sha256:99255c1cb8cfa5a17492c9f17027a70af71b4a44caccf24e4600cb09b5ed2851",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
