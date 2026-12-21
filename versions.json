@@ -21,12 +21,12 @@
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-20",
-  "built_at_utc": "2026-12-20T11:05:05Z",
-  "image_digest": "dgcosenza/qbittorrent@sha256:da8c186a7efe85b3cbdc1d68d15fa5aece0feeab68cb2ae090d6c0307faae2d2",
-  "ghcr_digest": "ghcr.io/dgcosenza/qbittorrent@sha256:da8c186a7efe85b3cbdc1d68d15fa5aece0feeab68cb2ae090d6c0307faae2d2",
+  "build_date": "2026-12-21",
+  "built_at_utc": "2026-12-21T13:28:03Z",
+  "image_digest": "dgcosenza/qbittorrent@sha256:89ebc63702620e9bba267eeffb71575d5acae8566f4bba8a1941d5f7fee10cd7",
+  "ghcr_digest": "ghcr.io/dgcosenza/qbittorrent@sha256:89ebc63702620e9bba267eeffb71575d5acae8566f4bba8a1941d5f7fee10cd7",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
