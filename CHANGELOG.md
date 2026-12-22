@@ -11,9 +11,8 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 - Verified components: qBittorrent-nox `5.1.0`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
 - Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
-- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (27 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/qbittorrent@sha256:2527833490278d622c2b37a1e824adeb1a7d820bf6398e70abac079fab3007f7` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (29 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/qbittorrent@sha256:2fc96ce535af11ae11283b08dac20b6c8250bc79aecb026d2f93e69400952f09` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ---
 
 ## [5.1.0] — 2026-12-21

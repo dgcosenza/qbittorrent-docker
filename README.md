@@ -52,11 +52,11 @@ A hardened, rootless multi-arch **qBittorrent (`qbittorrent-nox`)** headless Bit
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 72.7 MB, arm64: 200.6 MB` |
 | Last verified build (UTC) | `2026-12-22` |
-| Published multi-arch digest | `dgcosenza/qbittorrent@sha256:2527833490278d622c2b37a1e824adeb1a7d820bf6398e70abac079fab3007f7` |
-| GHCR mirror | `ghcr.io/dgcosenza/qbittorrent@sha256:2527833490278d622c2b37a1e824adeb1a7d820bf6398e70abac079fab3007f7` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/qbittorrent@sha256:2527833490278d622c2b37a1e824adeb1a7d820bf6398e70abac079fab3007f7` |
+| Published multi-arch digest | `dgcosenza/qbittorrent@sha256:2fc96ce535af11ae11283b08dac20b6c8250bc79aecb026d2f93e69400952f09` |
+| GHCR mirror | `ghcr.io/dgcosenza/qbittorrent@sha256:2fc96ce535af11ae11283b08dac20b6c8250bc79aecb026d2f93e69400952f09` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/qbittorrent@sha256:2fc96ce535af11ae11283b08dac20b6c8250bc79aecb026d2f93e69400952f09` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (27 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (29 upstream-unfixed) |
 <!-- versions:end -->
 
 ## Supported Tags
